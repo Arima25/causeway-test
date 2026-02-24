@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "testing",
+    "dev": "testing-dev"
+  },
+  "targets": {},
+  "etags": {}
+}
